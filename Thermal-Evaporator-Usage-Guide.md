@@ -1,11 +1,11 @@
-**Link to Risk Assessment:**
+# **Link to Risk Assessment:**
 [C6 Angstrom Thermal Evaporator Risk Assessment (January 2025)](https://docs.google.com/document/d/18kW43vQ8_LB-qfRxYcgYJWK9kFfYGm1b/edit)
 
-**Helpful Links:**
+# **Helpful Links:**
 * [Lesker Material-Source compatibility](https://www.lesker.com/newweb/deposition_materials/materialdepositionchart.cfm?pgid=0)
 * [Luxel RADAK® Crucible Selection Guide](https://luxel.com/wp-content/uploads/2022/05/Crucible-Selection-Guide-Rev.04-2022.pdf) 
 
-**Routine Maintenance tasks:**
+# **Routine Maintenance tasks:**
 
 * Replacing the sensors (when sensor lifetime is below 95%, usually every time for Ag)
 * Topping up pump oil
